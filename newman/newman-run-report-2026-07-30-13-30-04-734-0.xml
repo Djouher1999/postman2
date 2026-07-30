@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="API Thrundrz Preprod bloque" tests="8" time="0.571">
+  <testsuite name="creation compte" id="d16dbbcb-6105-4d6d-9934-b8ac7f45f713" timestamp="2026-07-30T13:30:03.463Z" tests="2" failures="0" errors="0" time="0.328">
+    <testcase name="Status code is 200" time="0.328" classname="CreationCompte"/>
+    <testcase name="Tocken existe" time="0.328" classname="CreationCompte"/>
+  </testsuite>
+  <testsuite name="liste utilisateurs" id="6583728c-1e64-46a2-91f6-c5f7820d3a2c" timestamp="2026-07-30T13:30:03.463Z" tests="2" failures="0" errors="0" time="0.033">
+    <testcase name="Get 2 users" time="0.033" classname="ListeUtilisateurs"/>
+    <testcase name="Status code is 200" time="0.033" classname="ListeUtilisateurs"/>
+  </testsuite>
+  <testsuite name="abonnement1" id="50da48d5-097b-4005-9364-6bd2fd3cb359" timestamp="2026-07-30T13:30:03.463Z" tests="0" failures="0" errors="0" time="0.037"/>
+  <testsuite name="abonnement2" id="5c2bab96-c62c-4a94-82b8-3ac4524dc8c9" timestamp="2026-07-30T13:30:03.463Z" tests="0" failures="0" errors="0" time="0.033"/>
+  <testsuite name="liste abonnement" id="135f6746-4213-4308-9961-2530f95ae917" timestamp="2026-07-30T13:30:03.463Z" tests="2" failures="0" errors="0" time="0.033">
+    <testcase name="Status code is 200" time="0.033" classname="ListeAbonnement"/>
+    <testcase name="verifier abonnement" time="0.033" classname="ListeAbonnement"/>
+  </testsuite>
+  <testsuite name="bloquer1" id="789477fb-8810-414f-b786-644d1f19f100" timestamp="2026-07-30T13:30:03.463Z" tests="0" failures="0" errors="0" time="0.034"/>
+  <testsuite name="bloquer2" id="1dd0a7be-b99f-4ba2-aa32-b64d49cf5910" timestamp="2026-07-30T13:30:03.463Z" tests="0" failures="0" errors="0" time="0.038"/>
+  <testsuite name="liste bloques" id="61a73a03-e546-4370-9449-2039b43a3c90" timestamp="2026-07-30T13:30:03.463Z" tests="2" failures="0" errors="0" time="0.035">
+    <testcase name="Status code is 200" time="0.035" classname="ListeBloques"/>
+    <testcase name="verifier liste bloques" time="0.035" classname="ListeBloques"/>
+  </testsuite>
+</testsuites>
